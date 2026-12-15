@@ -22,7 +22,7 @@ install.
 if (!require(BiocManager))
     install.packages("BiocManager")
 
-BiocManager::install(<PackageName>)
+BiocManager::install("<PackageName>")
 ```
 
 See the respective package websites for details.
