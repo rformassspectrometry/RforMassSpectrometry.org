@@ -14,14 +14,18 @@ page](https://rformassspectrometry.r-universe.dev/ui#packages).
 
 ## Installation and use
 
-Execute
-`BiocManager::install("RforMassSpectrometry/RforMassSpectrometry")` to
-install all the *RforMassSpectrometry* packages.
+All packages can be installed from Bioconductor with the following
+command, replacing `<PackageName>` with the package you want to
+install.
 
-Load the core packages with `library("RforMassSpectrometry")`.
+```r
+if (!require(BiocManager))
+    install.packages("BiocManager")
 
-[More informations ...](https://rformassspectrometry.github.io/RforMassSpectrometry/articles/RforMassSpectrometry.html#installation)
+BiocManager::install(<PackageName>)
+```
 
+See the respective package websites for details.
 
 ## Packages
 
